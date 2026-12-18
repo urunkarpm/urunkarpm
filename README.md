@@ -32,22 +32,21 @@ focus:
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**yukuza-launcher**](https://github.com/urunkarpm/yukuza-launcher) | Cinematic Android TV launcher with aurora UI, smart ordering, live weather/AQI & Now Playing | `Kotlin` `Compose` |
+| [**Chronos**](https://github.com/urunkarpm/Chronos) | Real-time global time zone dashboard & 3D WebGL Earth visualizer with orbital satellite tracking & live weather | `TypeScript` `React` `Three.js` |
 | [**WallpprEngx**](https://github.com/urunkarpm/WallpprEngx) | Lightweight native Windows live video wallpaper engine | `Rust` `Win32` `D3D11` |
 | [**drawer**](https://github.com/urunkarpm/drawer) | Minimal, fast Android launcher with collapsible accordions & floating glass dock | `Kotlin` `Android` |
 | [**pingpin**](https://github.com/urunkarpm/pingpin) | Automated, privacy-focused office attendance tracker | `Kotlin` `Android` |
 | [**logpaper**](https://github.com/urunkarpm/logpaper) | Android live wallpaper streaming real-time or simulated logs as a hacker terminal | `Kotlin` `Live Wallpaper` |
-| [**Herupa**](https://github.com/urunkarpm/Herupa) | Sleek, top-pinned desktop assistant | `Rust` `Desktop` |
+| [**MendiKot**](https://github.com/urunkarpm/MendiKot) | Modern offline Android card game edition of MendiKot (Mindi) with smart AI bots & local QR/Hotspot multiplayer | `Kotlin` `Android` |
 
 <details>
-<summary>More projects (Clean-Slate, MendiKot, Tiny-Meds, Chronos…)</summary>
+<summary>More projects (Clean-Slate, Tiny-Meds, Society-Gaurdian, easytest…)</summary>
 <br />
 
 - [**Clean-Slate**](https://github.com/urunkarpm/Clean-Slate) — Cross-platform desktop utility that resets QA workstations to a clean baseline in one click (`Rust`)
-- [**MendiKot**](https://github.com/urunkarpm/MendiKot) — Offline Android card game with AI bots & local QR/Hotspot multiplayer (`Kotlin`)
 - [**Tiny-Meds**](https://github.com/urunkarpm/Tiny-Meds) — Track doses, schedules & safety for your little one (`Dart`)
 - [**Society-Gaurdian**](https://github.com/urunkarpm/Society-Gaurdian) — Residential society management app (`Dart`)
-- [**Chronos**](https://github.com/urunkarpm/Chronos) & [**easytest**](https://github.com/urunkarpm/easytest) (`TypeScript`)
+- [**easytest**](https://github.com/urunkarpm/easytest) (`TypeScript`)
 
 </details>
 
